@@ -1,4 +1,5 @@
 
+![The Organized Enterprise](assets/banner_t-o-e.png)
 # The Organized Enterprise
 
 ### Better systems. Better business.
