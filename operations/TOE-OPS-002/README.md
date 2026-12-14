@@ -1,4 +1,4 @@
-![The Organized Enterprise](assets/banner_t-o-e.png)
+![The Organized Enterprise](../../assets/banner_t-o-e.png)
 
 # Standard Operating Procedure Toolkit
 
@@ -11,10 +11,13 @@ Document. Standardize. Implement.
 | Product ID | TOE-OPS-002 |
 | Category | Business Operations |
 | Version | 1.0 |
-| Status | Pre-release |
+| Status | Available |
 | Format | Microsoft Word and Excel |
 | License | Single Organization |
-| Proposed Price | $14.99 USD |
+| Price | $14.99 USD |
+| Delivery | Digital Download |
+
+[![Purchase Toolkit](https://img.shields.io/badge/PURCHASE_TOOLKIT-$14.99-203B37?style=for-the-badge)](https://payhip.com/b/p3FKf)
 
 ## Product Overview
 
@@ -26,6 +29,7 @@ Designed for small businesses, entrepreneurs, nonprofit organizations, and growi
 
 | Resource | Format |
 |---|---|
+| Getting Started Instructions | TXT |
 | Master SOP Template | DOCX |
 | Completed SOP Example | DOCX |
 | SOP Master Directory | XLSX |
@@ -52,17 +56,31 @@ Designed for small businesses, entrepreneurs, nonprofit organizations, and growi
 - Quality assurance professionals
 - Nonprofit organizations
 
-## Product Availability
+## Purchase & Download
 
-This product is currently undergoing final release preparation.
+**Available now — $14.99 USD**
 
-Purchase and download information will be published upon commercial release.
+[![Purchase Toolkit](https://img.shields.io/badge/PURCHASE_TOOLKIT-$14.99-203B37?style=for-the-badge)](https://payhip.com/b/p3FKf)
+
+Secure checkout and automated digital delivery are provided through Payhip.
+
+All product resources are delivered in a single downloadable ZIP file.
+
+No physical product will be shipped.
+
+## Software Requirements
+
+- Microsoft Word
+- Microsoft Excel
+- Software capable of extracting ZIP files
+
+Compatibility with alternative applications has not been verified.
 
 ## Release History
 
-| Version | Status | Description |
-|---|---|---|
-| 1.0 | Pre-release | Initial product development |
+| Version | Release Date | Status | Description |
+|---|---|---|---|
+| 1.0 | December 13, 2026 | Released | Initial commercial release |
 
 ## Licensing
 
@@ -72,10 +90,16 @@ Unauthorized resale and redistribution are prohibited.
 
 ## Contact and Support
 
-Email: info@toe.global
+Email: [info@toe.global](mailto:info@toe.global)
 
-Website: https://toe.global
+Website: [toe.global](https://toe.global)
+
+[Return to Product Catalog](../../README.md)
 
 ---
+
+**The Organized Enterprise**
+
+Better systems. Better business.
 
 © 2026 The Organized Enterprise. All rights reserved.
