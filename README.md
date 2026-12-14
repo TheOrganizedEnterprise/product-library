@@ -1,12 +1,12 @@
-
 ![The Organized Enterprise](assets/banner_t-o-e.png)
+
 # The Organized Enterprise
 
 ### Better systems. Better business.
 
 Practical business systems, operational templates, and digital tools designed to simplify how organizations work.
 
-[Website](http://toe.global) | [LinkedIn](https://www.linkedin.com/company/the-organized-enterprise/) | [Contact](mailto:info@toe.global)
+[Website](https://toe.global) | [Shop](https://payhip.com/TOEGlobal) | [LinkedIn](https://www.linkedin.com/company/the-organized-enterprise/) | [Contact](mailto:info@toe.global)
 
 ---
 
@@ -35,11 +35,13 @@ Our resources are designed for small businesses, entrepreneurs, nonprofit organi
 
 ## Product Catalog
 
-| Product ID | Product | Version | Status |
-|---|---|---|---|
-| TOE-OPS-002 | Standard Operating Procedure Toolkit | 1.0 | In Development |
+| Product ID | Product | Version | Status | Price (USD) | Purchase |
+|---|---|---|---|---:|---|
+| TOE-OPS-002 | [Standard Operating Procedure Toolkit](operations/TOE-OPS-002/README.md) | 1.0 | Available | $14.99 | [Buy Now](https://payhip.com/b/p3FKf) |
 
 Additional products will be added as they complete development and quality assurance.
+
+[![Browse Our Store](https://img.shields.io/badge/BROWSE_OUR_STORE-203B37?style=for-the-badge)](https://payhip.com/TOEGlobal)
 
 ## Product Standards
 
@@ -65,7 +67,9 @@ This public repository provides access to:
 - Selected complimentary resources
 - Commercial product purchase links
 
-Commercial products are distributed separately through our official sales platform. Availability and purchase links will be published as products are released.
+Commercial products are distributed through our official Payhip storefront, which provides secure checkout and automated digital delivery.
+
+[Visit Our Store](https://payhip.com/TOEGlobal)
 
 ## Our Digital Ecosystem
 
@@ -89,10 +93,14 @@ Public visibility of this repository does not constitute permission to commercia
 
 Dallas, Texas, United States
 
-Email: info@toe.global
+Email: [info@toe.global](mailto:info@toe.global)
 
-Website: http://toe.global
+Website: [toe.global](https://toe.global)
+
+Store: [The Organized Enterprise Marketplace](https://payhip.com/TOEGlobal)
 
 ---
+
+**Better systems. Better business.**
 
 © 2026 The Organized Enterprise. All rights reserved.
